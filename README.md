@@ -100,16 +100,4 @@ My background in education trained me to measure human performance, run continuo
 
 ---
 
-## Repository Structure
-
-```text
-yourusername.github.io/
-├── README.md                          # Portfolio homepage
-├── assets/
-│   ├── Jordan_Taylor_Resume.pdf       # Downloadable resume
-│   └── images/                        # Dashboard screenshots & charts
-├── projects/
-│   ├── customer-churn-analysis/       # SQL scripts, Power BI preview, write-up
-│   ├── program-impact-evaluation/     # Research brief, survey instrument, data
-│   └── ecommerce-pricing-study/       # Excel workbook, case study summary
 
